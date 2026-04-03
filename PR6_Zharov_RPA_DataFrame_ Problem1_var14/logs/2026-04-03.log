@@ -1,0 +1,58 @@
+2026-04-03T10:12:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:12:22+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\4bed186d-0614-45f5-93dc-61e3f6e3f707\matrix_358.py
+2026-04-03T10:12:23+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\4bed186d-0614-45f5-93dc-61e3f6e3f707\matrix_358.py Ошибка: Worksheet named 'Лист 1' not found
+2026-04-03T10:12:23+0300 Окно выполнения: Процесс 1: ERROR:  ["Worksheet named 'Лист 1' not found"]
+2026-04-03T10:12:25+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:12:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:12:32+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\8ac6e642-1598-4c69-9d83-b360b3b87427\matrix_358.py
+2026-04-03T10:12:37+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\8ac6e642-1598-4c69-9d83-b360b3b87427\matrix_358.py
+2026-04-03T10:12:39+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:13:32+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:13:33+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\710dcb1f-0714-433c-b94f-e4420e8dbd99\matrix_358.py
+2026-04-03T10:13:38+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\710dcb1f-0714-433c-b94f-e4420e8dbd99\matrix_358.py
+2026-04-03T10:13:40+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:13:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:13:55+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\4cd4b158-0d58-410e-87dd-82291a4ffe4e\matrix_358.py
+2026-04-03T10:14:02+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\4cd4b158-0d58-410e-87dd-82291a4ffe4e\matrix_358.py
+2026-04-03T10:14:03+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:14:07+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:14:09+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\f3892e46-926e-4c79-99d1-7695b1a399c9\matrix_358.py
+2026-04-03T10:14:11+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\f3892e46-926e-4c79-99d1-7695b1a399c9\matrix_358.py
+2026-04-03T10:14:13+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:15:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:15:03+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\edd5f41d-3ee0-4bc2-b87e-8f02a2a93ac5\matrix_358.py
+2026-04-03T10:15:11+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\edd5f41d-3ee0-4bc2-b87e-8f02a2a93ac5\matrix_358.py
+2026-04-03T10:15:12+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:16:16+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:16:18+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\8b8de6f1-9a58-4636-ae2e-66a628bf9446\matrix_358.py
+2026-04-03T10:16:22+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\8b8de6f1-9a58-4636-ae2e-66a628bf9446\matrix_358.py
+2026-04-03T10:16:23+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:17:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:17:05+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\6ddbf692-6cae-429c-8bbd-c051a89eae6b\matrix_358.py
+2026-04-03T10:17:19+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\6ddbf692-6cae-429c-8bbd-c051a89eae6b\matrix_358.py
+2026-04-03T10:17:21+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:24:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:24:25+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\e6ee19cd-7130-4c27-9d08-9e8c66eb5b3d\matrix_358.py
+2026-04-03T10:24:38+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\e6ee19cd-7130-4c27-9d08-9e8c66eb5b3d\matrix_358.py
+2026-04-03T10:24:40+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:26:07+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:26:09+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\c31e9cb9-0769-49d6-8b74-cc94672ee372\matrix_358.py
+2026-04-03T10:26:13+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\c31e9cb9-0769-49d6-8b74-cc94672ee372\matrix_358.py
+2026-04-03T10:26:15+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:27:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:27:56+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\7c59dcb3-150e-478c-92db-8489c6e12c1e\matrix_358.py
+2026-04-03T10:28:03+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\7c59dcb3-150e-478c-92db-8489c6e12c1e\matrix_358.py
+2026-04-03T10:28:04+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:28:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:28:46+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\422e71bf-5cd5-478d-8ef5-3a347199d690\matrix_358.py
+2026-04-03T10:28:46+0300 ERROR: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\422e71bf-5cd5-478d-8ef5-3a347199d690\matrix_358.py Ошибка: [Errno 13] Permission denied: 'C:\\Users\\4aik\\Documents\\ПКС\\3_curse\\6_sem\\PR6\\PR6_Zharov_RPA_DataFrame_ Problem1_var14\\resource\\support_employees.xlsx'
+2026-04-03T10:28:46+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 13] Permission denied: 'C:\\\\Users\\\\4aik\\\\Documents\\\\ПКС\\\\3_curse\\\\6_sem\\\\PR6\\\\PR6_Zharov_RPA_DataFrame_ Problem1_var14\\\\resource\\\\support_employees.xlsx'"]
+2026-04-03T10:28:48+0300 ERROR: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:28:53+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T10:28:54+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\d87c35a0-1265-4042-a180-1843e5c78dc1\matrix_358.py
+2026-04-03T10:29:05+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\d87c35a0-1265-4042-a180-1843e5c78dc1\matrix_358.py
+2026-04-03T10:29:06+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T12:33:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
+2026-04-03T12:33:07+0300 INFO: Старт робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\49385b1d-855f-4ce7-b35e-725aa7ab27e8\matrix_358.py
+2026-04-03T12:33:14+0300 INFO: Завершение работы робота: C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\resource\49385b1d-855f-4ce7-b35e-725aa7ab27e8\matrix_358.py
+2026-04-03T12:33:16+0300 INFO: Завершение выполнения процесса. C:\Users\4aik\Documents\ПКС\3_curse\6_sem\PR6\PR6_Zharov_RPA_DataFrame_ Problem1_var14\process\Процесс 1.json
